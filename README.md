@@ -1,17 +1,17 @@
 # Zhaojie Chai
 
-Postdoctoral Research Associate in the [CRUNCH Group](https://www.brown.edu/research/projects/crunch/), Division of Applied Mathematics, Brown University, working with [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis).
+I am a Postdoctoral Research Associate in the [CRUNCH Group](https://www.brown.edu/research/projects/crunch/), Division of Applied Mathematics at Brown University, working with [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis). I obtained my Ph.D. from the University of Connecticut.
 
-I build particle models of soft and living matter and run them at scale, mostly in LAMMPS: how red blood cells change shape and get trapped in disease, how a blood clot breaks apart, how a droplet wets a wall. I also work on scientific machine learning (physics-informed neural networks and Kolmogorov-Arnold networks) and AI agents, which help me fit these models to data and speed them up.
+I build particle models of soft and living matter and run them at scale, mostly in LAMMPS. The same family of methods lets me look at quite different problems: how red blood cells change shape and get trapped in disease, how a blood clot breaks apart, how a droplet wets a wall, and how heat spreads through a battery cell. I also work on scientific machine learning and AI agents, which help me fit these models to data and speed them up.
 
-[Website](https://zhaojiec.github.io) · [Google Scholar](https://scholar.google.com/citations?user=Uc0sdEUAAAAJ) · [ORCID](https://orcid.org/0000-0001-6571-247X) · [LinkedIn](https://www.linkedin.com/in/zhaojiechai)
+[Website](https://zhaojiec.github.io) · [ORCID](https://orcid.org/0000-0001-6571-247X) · [LinkedIn](https://www.linkedin.com/in/zhaojiechai)
 
 ## Software
 
 - [rbc-dpd-lammps](https://github.com/ZhaojieC/rbc-dpd-lammps) and [rbc-dpd-lammps-gpu](https://github.com/ZhaojieC/rbc-dpd-lammps-gpu): a red blood cell model (dissipative particle dynamics) for LAMMPS, on CPUs and on one NVIDIA GPU, with five small examples (*Biophysical Journal*, 2026).
 - [PINN-PIKAN-JAX-Crunch-George-Karniadakis](https://github.com/ZhaojieC/PINN-PIKAN-JAX-Crunch-George-Karniadakis): physics-informed neural networks (PINNs) and Kolmogorov-Arnold networks (PIKANs) in JAX that infer the parameters of a macrophage signaling model (*PNAS Nexus*, 2026).
 - [particlegym](https://github.com/ZhaojieC/particlegym): physics-based particle simulations as fast reinforcement-learning environments in JAX: crowds, games, swimmers, cells.
-- [cellgemma-bench](https://github.com/ZhaojieC/cellgemma-bench): a benchmark that scores perturbation-response models such as CellGemma against measured directions and the data-set average.
+- [cellgemma-bench](https://github.com/ZhaojieC/cellgemma-bench): every answer behind *Auditing CellGemma*, a reader for CellGemma's sampled gene lists, and a benchmark that scores any perturbation model against measured directions and the data-set average.
 
 ## Publications
 
