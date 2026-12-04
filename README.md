@@ -1,17 +1,22 @@
 # Zhaojie Chai
 
-I am a Postdoctoral Research Associate in the [CRUNCH Group](https://www.brown.edu/research/projects/crunch/), Division of Applied Mathematics at Brown University, working with [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis). I obtained my Ph.D. from the University of Connecticut.
+I am a Postdoctoral Research Associate in the [CRUNCH Group](https://www.brown.edu/research/projects/crunch/) of Prof. [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis), Division of Applied Mathematics, Brown University. I obtained my Ph.D. from the University of Connecticut.
 
-I build particle models of soft and living matter and run them at scale, mostly in LAMMPS. The same family of methods lets me look at quite different problems: how red blood cells change shape and get trapped in disease, how a blood clot breaks apart, how a droplet wets a wall, and how heat spreads through a battery cell. I also work on scientific machine learning and AI agents, which help me fit these models to data and speed them up.
+My research is in scientific machine learning: neural networks that learn from data while obeying physical laws. I use physics-informed neural networks (PINNs) and physics-informed Kolmogorov-Arnold networks (PIKANs), written in JAX, to infer the unknown parameters of cell signaling models from noisy data, with uncertainty quantification. I also train agents with deep reinforcement learning in physics-based particle environments, and work on self-improving teams of AI agents for autonomous discovery and for evolving numerical algorithms.
+
+Behind this is a background in particle methods: molecular dynamics and dissipative particle dynamics, run at scale in LAMMPS on CPUs and GPUs. With them I study how red blood cells change shape and get trapped in disease, how a blood clot breaks apart, how a droplet wets a wall, and how heat spreads through a battery cell. The same simulations supply training data for surrogate models.
+
+**Methods:** Scientific machine learning · PINNs / PIKANs · Neural networks · DeepONet · Deep reinforcement learning · AI agents · JAX · Dissipative particle dynamics · Molecular dynamics
 
 [Website](https://zhaojiec.github.io) · [ORCID](https://orcid.org/0000-0001-6571-247X) · [LinkedIn](https://www.linkedin.com/in/zhaojiechai)
 
 ## Software
 
-- [rbc-dpd-lammps](https://github.com/ZhaojieC/rbc-dpd-lammps) and [rbc-dpd-lammps-gpu](https://github.com/ZhaojieC/rbc-dpd-lammps-gpu): a red blood cell model (dissipative particle dynamics) for LAMMPS, on CPUs and on one NVIDIA GPU, with five small examples (*Biophysical Journal*, 2026).
-- [PINN-PIKAN-JAX-Crunch-George-Karniadakis](https://github.com/ZhaojieC/PINN-PIKAN-JAX-Crunch-George-Karniadakis): physics-informed neural networks (PINNs) and Kolmogorov-Arnold networks (PIKANs) in JAX that infer the parameters of a macrophage signaling model (*PNAS Nexus*, 2026).
-- [particlegym](https://github.com/ZhaojieC/particlegym): physics-based particle simulations as fast reinforcement-learning environments in JAX: crowds, games, swimmers, cells.
+- [PINN-PIKAN-JAX-Crunch-George-Karniadakis](https://github.com/ZhaojieC/PINN-PIKAN-JAX-Crunch-George-Karniadakis): physics-informed neural networks (PINNs) and Kolmogorov-Arnold networks (PIKANs) in JAX that infer the parameters of a macrophage signaling model, with uncertainty quantification (*PNAS Nexus*, 2026).
+- [ParticleGym-Crunch-George-Karniadakis](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis) ([documentation](https://zhaojiec.github.io/ParticleGym-Crunch-George-Karniadakis/)): physics-based particle simulations as fast reinforcement-learning environments in JAX, in 2D and 3D: crowds, games, swimmers, cells.
 - [cellgemma-bench](https://github.com/ZhaojieC/cellgemma-bench): every answer behind *Auditing CellGemma*, a reader for CellGemma's sampled gene lists, and a benchmark that scores any perturbation model against measured directions and the data-set average.
+- [RBC-DPD-LAMMPS-Crunch-George-Karniadakis](https://github.com/ZhaojieC/RBC-DPD-LAMMPS-Crunch-George-Karniadakis) and [RBC-DPD-LAMMPS-GPU-Crunch-George-Karniadakis](https://github.com/ZhaojieC/RBC-DPD-LAMMPS-GPU-Crunch-George-Karniadakis): a red blood cell model (dissipative particle dynamics) for LAMMPS, on CPUs and on one NVIDIA GPU, with five small examples (*Biophysical Journal*, 2026).
+- [Drone-Encircle-Crunch-George-Karniadakis](https://github.com/ZhaojieC/Drone-Encircle-Crunch-George-Karniadakis): a multi-agent drone encirclement prototype built on ParticleGym.
 
 ## Publications
 
@@ -20,7 +25,7 @@ I build particle models of soft and living matter and run them at scale, mostly 
 1. Receptor abundance alone underpredicts red blood cell adhesion in Gaucher disease. **Zhaojie Chai**, Pierre A. Buffet, Melanie Franco, George Em Karniadakis. *arXiv:2611.27960, 2026*. [arXiv](https://arxiv.org/abs/2611.27960)
 1. Splenic retention of echinocytes in stored blood and disease. **Zhaojie Chai**\*, Jianlu Zheng\*, He Li, Ming Dao, George Em Karniadakis. *arXiv:2611.16241, 2026*. [arXiv](https://arxiv.org/abs/2611.16241)
 1. The typical red cell makes too little vacuole material for coalescence to build the large vacuoles of pocked cells. **Zhaojie Chai**\*, Jianlu Zheng\*, He Li, Ming Dao, George Em Karniadakis. *arXiv:2610.22646, 2026*. [arXiv](https://arxiv.org/abs/2610.22646)
-1. Quantifying the biophysical properties of red blood cells in Gaucher disease. **Zhaojie Chai**, Marine de Person, Pierre A. Buffet, Melanie Franco, George Em Karniadakis. *Biophysical Journal 125(23), 6766-6785, 2026*. [Pub](https://doi.org/10.1016/j.bpj.2026.10.021) [arXiv](https://arxiv.org/abs/2608.24021) [Code](https://github.com/ZhaojieC/rbc-dpd-lammps)
+1. Quantifying the biophysical properties of red blood cells in Gaucher disease. **Zhaojie Chai**, Marine de Person, Pierre A. Buffet, Melanie Franco, George Em Karniadakis. *Biophysical Journal 125(23), 6766-6785, 2026*. [Pub](https://doi.org/10.1016/j.bpj.2026.10.021) [arXiv](https://arxiv.org/abs/2608.24021) [Code](https://github.com/ZhaojieC/RBC-DPD-LAMMPS-Crunch-George-Karniadakis)
 1. Quantifying the biophysical properties of stomatocytes in health and disease. **Zhaojie Chai**, Jianlu Zheng, He Li, Ming Dao, George Em Karniadakis. *Biophysical Journal 125(23), 6578-6601, 2026*. [Pub](https://doi.org/10.1016/j.bpj.2026.10.007) [arXiv](https://arxiv.org/abs/2606.05227)
 1. A multiscale signaling-biophysical framework reveals mechanisms of macrophage-mediated RBC clearance in sickle cell and Gaucher disease. **Zhaojie Chai**, Nazanin Ahmadi Daryakenari, George Em Karniadakis. *PNAS Nexus 5(10), pgag348, 2026*. [Pub](https://doi.org/10.1093/pnasnexus/pgag348) [Code](https://github.com/ZhaojieC/PINN-PIKAN-JAX-Crunch-George-Karniadakis)
 1. Quantifying reticulocyte biomechanics in health and disease. **Zhaojie Chai**, Jianlu Zheng, He Li, Ming Dao, George Em Karniadakis. *arXiv:2607.21810, 2026*. [arXiv](https://arxiv.org/abs/2607.21810)
