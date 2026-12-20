@@ -14,7 +14,7 @@ Behind this is a background in particle methods: molecular dynamics and dissipat
 
 - [PINN-PIKAN-JAX-Crunch-George-Karniadakis](https://github.com/ZhaojieC/PINN-PIKAN-JAX-Crunch-George-Karniadakis): physics-informed neural networks (PINNs) and Kolmogorov-Arnold networks (PIKANs) in JAX that infer the parameters of a macrophage signaling model, with uncertainty quantification (*PNAS Nexus*, 2026).
 - [ParticleGym-Crunch-George-Karniadakis](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis) ([documentation](https://zhaojiec.github.io/ParticleGym-Crunch-George-Karniadakis/)): physics-based particle simulations as fast reinforcement-learning environments in JAX, in 2D and 3D: crowds, games, swimmers, cells.
-- [cellgemma-bench](https://github.com/ZhaojieC/cellgemma-bench): every answer behind *Auditing CellGemma*, a reader for CellGemma's sampled gene lists, and a benchmark that scores any perturbation model against measured directions and the data-set average.
+- [cellgemma-bench](https://github.com/ZhaojieC/cellgemma-bench) — Evaluate CellGemma prompt coverage, specificity and inference cost using stored responses. [Reproduce the preprint without a GPU](https://github.com/ZhaojieC/cellgemma-bench/tree/main/single_gene) · [BibTeX](https://github.com/ZhaojieC/cellgemma-bench/blob/main/CellGemma.bib)
 - [RBC-DPD-LAMMPS-Crunch-George-Karniadakis](https://github.com/ZhaojieC/RBC-DPD-LAMMPS-Crunch-George-Karniadakis) and [RBC-DPD-LAMMPS-GPU-Crunch-George-Karniadakis](https://github.com/ZhaojieC/RBC-DPD-LAMMPS-GPU-Crunch-George-Karniadakis): a red blood cell model (dissipative particle dynamics) for LAMMPS, on CPUs and on one NVIDIA GPU, with five small examples (*Biophysical Journal*, 2026).
 - [Drone-Encircle-Crunch-George-Karniadakis](https://github.com/ZhaojieC/Drone-Encircle-Crunch-George-Karniadakis): a multi-agent drone encirclement prototype built on ParticleGym.
 
@@ -22,6 +22,7 @@ Behind this is a background in particle methods: molecular dynamics and dissipat
 
 \* equal contribution
 
+1. Asking the Cell-Response Language Model CellGemma: Prompt Coverage, Specificity and Inference Cost. **Zhaojie Chai**, George Em Karniadakis. *bioRxiv preprint, 2026*. [Paper](https://doi.org/10.64898/2026.12.11.773294) · [Code and data](https://github.com/ZhaojieC/cellgemma-bench) · [BibTeX](https://github.com/ZhaojieC/cellgemma-bench/blob/main/CellGemma.bib)
 1. Receptor abundance alone underpredicts red blood cell adhesion in Gaucher disease. **Zhaojie Chai**, Pierre A. Buffet, Melanie Franco, George Em Karniadakis. *arXiv:2611.27960, 2026*. [arXiv](https://arxiv.org/abs/2611.27960)
 1. Splenic retention of echinocytes in stored blood and disease. **Zhaojie Chai**\*, Jianlu Zheng\*, He Li, Ming Dao, George Em Karniadakis. *arXiv:2611.16241, 2026*. [arXiv](https://arxiv.org/abs/2611.16241)
 1. The typical red cell makes too little vacuole material for coalescence to build the large vacuoles of pocked cells. **Zhaojie Chai**\*, Jianlu Zheng\*, He Li, Ming Dao, George Em Karniadakis. *arXiv:2610.22646, 2026*. [arXiv](https://arxiv.org/abs/2610.22646)
