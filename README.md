@@ -1,12 +1,14 @@
 # Zhaojie Chai
 
-**Scientific Machine Learning and Multiscale Modeling of Blood and Disease**
+**Physics-Informed AI for Therapeutic Design and Discovery**
 
 I am a Postdoctoral Research Associate in the [CRUNCH Group](https://sites.brown.edu/crunch-group/) of Prof. [George Em Karniadakis](https://sites.brown.edu/crunch-group/faculty/), Division of Applied Mathematics, Brown University. I obtained my Ph.D. from the University of Connecticut.
 
-My research is in scientific machine learning: neural networks that learn from data while obeying physical laws. I use physics-informed neural networks (PINNs) and physics-informed Kolmogorov-Arnold networks (PIKANs), written in JAX, to infer the unknown parameters of cell signaling models from noisy data, with uncertainty quantification. I also train agents with deep reinforcement learning in physics-based particle environments, and work on self-improving teams of AI agents for autonomous discovery and for evolving numerical algorithms.
+I develop physics-informed AI and multiscale computational models to understand disease mechanisms and advance therapeutic design and discovery. My work combines mechanistic simulation, scientific machine learning, and experimental or clinical data to infer biological parameters, quantify uncertainty, and predict cellular and tissue responses.
 
-Behind this is a background in particle methods: molecular dynamics and dissipative particle dynamics, run at scale in LAMMPS on CPUs and GPUs. With them I study how red blood cells change shape and get trapped in disease, how a blood clot breaks apart, how a droplet wets a wall, and how heat spreads through a battery cell. The same simulations supply training data for surrogate models.
+My current research builds on red blood cell biomechanics and blood rheology, including sickle cell and Gaucher disease, and extends toward evaluating drug efficacy and modeling medical devices. I use particle-based simulation and physics-informed learning to connect molecular and cellular processes with clinically relevant behavior. My longer-term goal is to develop predictive, interpretable AI methods for therapeutic design.
+
+Related work includes particle methods (molecular dynamics and dissipative particle dynamics in LAMMPS on CPUs and GPUs), reinforcement learning and AI agents for science, complex fluids, and heat and mass transfer.
 
 **Methods:** Scientific machine learning · PINNs / PIKANs · Neural networks · DeepONet · Deep reinforcement learning · AI agents · JAX · Dissipative particle dynamics · Molecular dynamics
 
